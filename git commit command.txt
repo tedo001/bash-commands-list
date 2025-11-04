@@ -1,0 +1,46 @@
+🧭 Step-by-Step: Push Your Local Changes to GitHub
+🪄 Step 1: Check Git Status
+
+In your VS Code terminal (make sure you’re in your project folder):
+
+git status
+
+
+You’ll see something like:
+
+On branch main
+Changes not staged for commit:
+  modified:   app/layout.js
+  deleted:    public/favicon.ico
+
+
+That means Git sees your changes (favicon removed, etc.).
+
+🧰 Step 2: Add All Changes
+
+Add the updated files to staging:
+
+git add .
+
+
+The . means “add everything changed”.
+
+💬 Step 3: Commit the Changes
+
+Now commit them with a message:
+
+git commit -m "Removed Lovable favicon and cleaned layout files"
+
+
+✅ You just saved your changes in your local Git history.
+
+☁️ Step 4: Push to GitHub
+
+Push your commits to your GitHub repo:
+
+git push
+
+
+If it’s your first push or you cloned with SSH, it might ask for your GitHub login/token — just follow the prompt once.
+
+✅ After that, your changes will appear on GitHub (refresh your repo page to confirm).
